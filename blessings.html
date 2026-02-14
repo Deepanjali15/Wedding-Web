@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blessings Wall</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Hidden Admin Button -->
+  <div id="admin-btn" title="Admin Access"></div>
+
+  <!-- Page Heading -->
+  <h1 class="title">Blessings Sealed With Love</h1>
+  <p class="subtitle">
+    These wishes will unfold at the right moment ✨
+  </p>
+
+  <!-- Envelope Wall (EMPTY – JS fills this) -->
+  <div class="wall"></div>
+
+  <!-- Floating Blessing Button -->
+  <button class="blessing-btn">💌 Write a Blessing</button>
+
+  <!-- Blessing Form Modal -->
+  <div id="form-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Write a Blessing 💖</h2>
+
+      <input type="text" id="nameInput" placeholder="Your Name" />
+      <textarea id="messageInput" placeholder="Your Blessing Message"></textarea>
+
+      <div class="button-row">
+  <button id="submitBlessing">Send Blessing</button>
+  <button class="close-btn">Close</button>
+</div>
+    </div>
+  </div>
+
+  <!-- Message View Modal -->
+<div id="message-modal" class="message-modal hidden">
+  <div class="message-box">
+    <span class="delete-btn hidden" id="deleteBtn">🗑️</span>
+
+    <p id="messageText"></p>
+    <span id="messageAuthor"></span>
+
+    <button class="close-message" id="closeMessage">Close</button>
+  </div>
+</div>
+
+
+  <!-- JS MUST be last -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
